@@ -76,7 +76,7 @@ export default function NuclearEnergy({ data, countryData }) {
                 <figure className="nuclear-visual">
 
                     <img
-                        src="/images/centrale-nucleaire-dubugey.jpg"
+                        src={`${import.meta.env.BASE_URL}images/centrale-nucleaire-dubugey.jpg`}
                         alt="Nuclear power station"
                     />
 

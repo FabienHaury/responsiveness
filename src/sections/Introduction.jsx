@@ -55,13 +55,13 @@ export default function Introduction() {
 
                         <img
                             className="energy-image energy-image-coal"
-                            src="/images/coal-power.jpg"
+                            src={`${import.meta.env.BASE_URL}images/coal-power.jpg`}
                             alt="Traditional coal-fired power plant"
                         />
 
                         <img
                             className="energy-image energy-image-renewable"
-                            src="/images/energy-landscape.jpg"
+                            src={`${import.meta.env.BASE_URL}images/energy-landscape.jpg`}
                             alt="Renewable energy landscape with wind turbines and solar panels"
                         />
 
